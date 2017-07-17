@@ -1,1 +1,6 @@
-![First](https://photos.google.com/album/AF1QipNWPNvNzFQM_Nrlob_bAMOOtV20L0QXvrLPSe1e/photo/AF1QipMlhcJVRW-S-fIBdcR7yRgppAspR5Zfib1XyPVX)
+![First](https://github.com/sumitkant/UoM_C1_Intro_to_DS_in_Python/blob/master/UoM%20Intro%20to%20DS%20in%20Python%20Notes/UoM%20Intro%20to%20DS_1.jpg)
+
+![Second](https://github.com/sumitkant/UoM_C1_Intro_to_DS_in_Python/blob/master/UoM%20Intro%20to%20DS%20in%20Python%20Notes/UoM%20Intro%20to%20DS_2.jpg)
+
+![Third](https://github.com/sumitkant/UoM_C1_Intro_to_DS_in_Python/blob/master/UoM%20Intro%20to%20DS%20in%20Python%20Notes/UoM%20Intro%20to%20DS_3.jpg)
+
